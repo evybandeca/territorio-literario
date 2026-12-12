@@ -62,3 +62,7 @@ Depois abra `http://localhost:8000`.
 O estado final de produção está em `docs/PRODUCTION_READINESS_2026-09-07.md`.
 
 A especificação canônica está em `docs/superpowers/specs/2026-09-07-territorio-literario-portal-design.md`.
+
+A jornada UX v1.1 está especificada em `docs/superpowers/specs/2026-09-08-ux-v1-1-journey-design.md`.
+
+O histórico consolidado de planos e decisões de cada fase (shell, escala, QA, direitos, Atlas, Biblioteca, leitor, polish, UX-01 e UX-02) está em `docs/HISTORICO_DE_DECISOES.md`.
